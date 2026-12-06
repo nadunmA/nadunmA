@@ -68,12 +68,12 @@ I'm a **Full-Stack Developer** (Java, Spring Boot, React) currently building my 
 
 <div align="center">
 
-<img height="170" src="https://readme-stats-fork-mauve.vercel.app/api/?username=nadunmA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img height="170" src="https://readme-stats-fork-mauve.vercel.app/api/?username=nadunmA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" alt="GitHub Stats" />
 <img height="170" src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=nadunmA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&hide=html&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nadunmA&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nadunmA&theme=tokyonight&hide_border=true&background=0D1117&date_format=M%20j%5B%2C%20Y%5D" alt="Streak Stats" />
 
 </div>
 
