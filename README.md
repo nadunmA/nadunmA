@@ -39,7 +39,7 @@ I'm a **Full-Stack Developer** (Java, Spring Boot, React) currently building my 
   <img src="https://skillicons.dev/icons?i=javascript,python,react,typescript,java,html,css,tailwind" />
 </p>
 
-#### ⚙️ Backend & Databases
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mongodb,mysql,postgres,redis" />
 </p>
