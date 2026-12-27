@@ -26,7 +26,7 @@ I'm a **Full-Stack Developer** (Java, Spring Boot, React) currently building my 
 
 ## 🌍 Open Source
 
-- **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** – Identified a bug where MCP tools were not registered when `springdoc.enable-default-api-docs=false` was used with grouped APIs. Submitted [PR #3441](https://github.com/springdoc/springdoc-openapi/pull/3441) with a fallback fix and regression test; the maintainer resolved it with a broader approach (tools from every API group) in [`b46782a`](https://github.com/springdoc/springdoc-openapi/commit/b46782a), merged to `main` and slated for **v3.2.1**.
+- **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** – Identified a bug where MCP tools were not registered when `springdoc.enable-default-api-docs=false` was used with grouped APIs. Submitted [PR #3441](https://github.com/springdoc/springdoc-openapi/pull/3441) with a fallback fix and regression test; the maintainer resolved it with a broader approach (tools from every API group) in [`b46782a`](https://github.com/springdoc/springdoc-openapi/commit/b46782a), shipped in [**v3.2.1**](https://github.com/springdoc/springdoc-openapi/releases/tag/v3.2.1) (Nov 2026).
 
 <br/>
 
