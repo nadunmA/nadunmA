@@ -6,7 +6,7 @@
   <a href="https://nadunalgoda.com">
     <img src="https://img.shields.io/badge/Portfolio-nadunalgoda.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/nadunal21/">
+  <a href="https://www.linkedin.com/in/nadun-algoda">
     <img src="https://img.shields.io/badge/LinkedIn-Nadun%20Algoda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/nadunmA">
