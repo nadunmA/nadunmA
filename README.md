@@ -20,7 +20,7 @@
 
 ### 👋 About Me
 
-I'm a **Full-Stack Developer** and IT undergraduate at **SLIIT** with a foundation in **Java, Spring Boot, React, Node.js, and Cloud/DevOps**. Right now, I'm actively **learning AI Engineering** by building real, evaluation-driven projects—from hybrid LLM routing and local RAG pipelines to AI agents and hallucination guardrails.
+I'm a **Full-Stack Developer** and IT undergraduate at **SLIIT** with a foundation in **Java, Spring Boot, React, Node.js, and Cloud/DevOps**. Right now, I'm actively **learning AI Engineering** by building real, evaluation-driven projects from hybrid LLM routing and local RAG pipelines to AI agents and hallucination guardrails.
 
 - 🛠️ **Core Strength:** Full-stack web applications, REST APIs, authentication/RBAC, Docker & AWS deployments
 - 🧠 **Currently Learning:** AI Engineering, RAG architectures, local LLMs, AI agents, and applied Machine Learning
@@ -40,7 +40,7 @@ I'm a **Full-Stack Developer** and IT undergraduate at **SLIIT** with a foundati
 
 ### 🌍 Open Source
 
-- **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** ![Merged in v3.2.1](https://img.shields.io/badge/Shipped-v3.2.1-10b981?style=flat-square) — Identified a bug where MCP tools were not registered when `springdoc.enable-default-api-docs=false` was used with grouped APIs. Submitted [PR #3441](https://github.com/springdoc/springdoc-openapi/pull/3441) with a fallback fix and regression test; resolved in [`b46782a`](https://github.com/springdoc/springdoc-openapi/commit/b46782a) and shipped in **[v3.2.1](https://github.com/springdoc/springdoc-openapi/releases/tag/v3.2.1)**.
+- **[springdoc-openapi](https://github.com/springdoc/springdoc-openapi)** ![Merged in v3.2.1](https://img.shields.io/badge/Shipped-v3.2.1-10b981?style=flat-square) - Identified a bug where MCP tools were not registered when `springdoc.enable-default-api-docs=false` was used with grouped APIs. Submitted [PR #3441](https://github.com/springdoc/springdoc-openapi/pull/3441) with a fallback fix and regression test; resolved in [`b46782a`](https://github.com/springdoc/springdoc-openapi/commit/b46782a) and shipped in **[v3.2.1](https://github.com/springdoc/springdoc-openapi/releases/tag/v3.2.1)**.
 
 ---
 
